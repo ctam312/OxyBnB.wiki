@@ -3,5 +3,5 @@
 
 * [API routes](https://github.com/ctam312/API-project/tree/main/backend#readme)
 * [Database schema](https://github.com/ctam312/API-project/blob/main/backend/airbnb_dbdiagram.png)
-* [Features list]()
+* [Features list](https://github.com/ctam312/API-project/wiki/Feature-List)
 * [Redux state shape](https://github.com/ctam312/API-project/wiki/Airbnb-Redux-Store-Shape)
