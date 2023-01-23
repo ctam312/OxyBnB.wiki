@@ -1,4 +1,7 @@
-# Welcome to OxyBnB wiki
+# Welcome to OxyBnB wiki 
+![android-chrome-192x192](https://user-images.githubusercontent.com/90665180/213995605-5f3193b6-bda7-4968-9d77-efb62f5fe275.png)
+
+
 ## Below are some links that you can view to get to know this project a little more:
 
 * [API routes](https://github.com/ctam312/API-project/tree/main/backend#readme)
